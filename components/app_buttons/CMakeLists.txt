@@ -1,0 +1,5 @@
+idf_component_register(
+    SRCS "app_buttons.c"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES esp_driver_gpio espressif__esp_tinyusb
+)
